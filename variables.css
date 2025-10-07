@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap');
+:root{
+    --Navy850: hsl(222, 26%, 31%);
+    --Navy900: hsl(223, 31%, 20%);
+    --Navy950: hsl(224, 36%, 15%);
+    --Navy700: hsl(225, 21%, 49%);
+    --Navy800: hsl(224, 28%, 35%);
+    --Red600: hsl(6, 63%, 50%);
+    --Red800: hsl(6, 70%, 34%);
+    --Gray200: hsl(0, 0%, 90%);
+    --GrayOrange400: hsl(28, 16%, 65%);
+    --Navy750: hsl(221, 14%, 31%);
+    --White: hsl(0, 100%, 100%);
+
+    --Gray300: hsl(0, 5%, 81%);
+    --Gray100: hsl(0, 0%, 93%);
+    --Bue500: hsl(185, 42%, 37%);
+    --Blue600: hsl(185, 58%, 25%);
+    --Orange700: hsl(25, 98%, 40%);
+    --Orange800: hsl(25, 99%, 27%);
+    --GreyOrange450: hsl(35, 11%, 61%);
+    --Gray900: hsl(60, 10%, 19%);
+
+    --Purple950: hsl(268, 75%, 9%);
+    --Purple900: hsl(268, 71%, 12%);
+    --Purple800: hsl(281, 89%, 26%);
+    --Purple400: hsl(285, 91%, 52%);
+    --Cyan500: hsl(176, 100%, 44%);
+    --Cyan400: hsl(177, 92%, 70%);
+    --Purple850: hsl(268, 47%, 21%);
+    --Purple750: hsl(290, 70%, 36%);
+    --Yellow300: hsl(52, 100%, 62%);
+    --Blue950: hsl(198, 20%, 13%);
+    --FontNum: 32px;
+}

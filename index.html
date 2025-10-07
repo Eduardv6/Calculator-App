@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="./variables.css">
+  <link rel="stylesheet" href="./style.css">
+  
+  <title>Frontend Mentor | Calculator app</title>
+
+</head>
+<body theme="navy">
+  <div class="calculator">
+    <div class="calculator__theme">
+      <div class="theme__title">
+        <span class="title">calc</span>
+      </div>
+      <div class="theme">
+        <div class="theme__picker">
+          <span class="options"> 1 2 3</span>
+        </div>
+        <div class="picker">
+          <span class="picker__title">THEME</span>
+          <div class="picker__buttons">
+            <input type="radio" name="theme" id="t1" value="navy" checked>
+            <label for="t1" aria-label="Tema 1"></label>
+            <input type="radio" name="theme" id="t2" value="gray">
+            <label for="t2" aria-label="Tema 2"></label>
+            <input type="radio" name="theme" id="t3" value="purple">
+            <label for="t3" aria-label="Tema 3"></label>
+            <span class="picker__thumb"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="calculator__display" id="display"></div>
+    <div class="calculator__btn">
+      <button class="btn-number" id="7">7</button>
+      <button class="btn-number" id="8">8</button>
+      <button class="btn-number" id="9">9</button>
+      <button class="btn-number" id="delete">DEL</button>
+
+      <button class="btn-number" id="4">4</button>
+      <button class="btn-number" id="5">5</button>
+      <button class="btn-number" id="6">6</button>
+      <button class="btn-number" id="+">+</button>
+
+      <button class="btn-number" id="1">1</button>
+      <button class="btn-number" id="2">2</button>
+      <button class="btn-number" id="3">3</button>
+      <button class="btn-number" id="-">-</button>
+
+      <button class="btn-number" id=".">.</button>
+      <button class="btn-number" id="0">0</button>
+      <button class="btn-number" id="/">/</button>
+      <button class="btn-number" id="*">x</button>
+
+      <button class="btn-operator" id="clear">RESET</button>
+      <button class="btn-operator" id="equal">=</button>
+    </div>
+  </div>
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Eduardo Villarroel</a>.
+  </div>
+  <script src="./main.js"></script>
+</body>
+</html>
